@@ -14,8 +14,8 @@
   table { width: 100%; border-collapse: collapse; table-layout: fixed; }
   th, td { border: 1px solid #777; padding: 3px 4px; text-align: center; }
   th { background: #eee; font-size: 11px; }
-  th:first-child, td:first-child { width: 2.35in; text-align: left; }
-  td { height: 22px; }
+  th:first-child, td:first-child { width: 2.45in; text-align: left; }
+  td { height: 21px; }
   .box { display: inline-block; width: 11px; height: 11px; border: 1.2px solid #333; border-radius: 2px; vertical-align: middle; }
   .no { color: #999; font-size: 10px; }
   .mid { display: flex; gap: 14px; margin-top: 10px; }
@@ -27,6 +27,7 @@
   .reward { margin: 8px 0 0; font-size: 12px; }
   .reward .line { width: 2.6in; }
   .note { margin: 8px 0 0; font-size: 10px; color: #444; }
+  .pill { margin: 8px 0 0; font-size: 11px; font-weight: bold; }
   .btn { display: block; margin: 12px auto 0; padding: 8px 18px; font-size: 14px; background: #111; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
   @media print {
     @page { size: letter portrait; margin: 0.35in; }
@@ -44,12 +45,12 @@
     <thead><tr><th>Chore</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead>
     <tbody>
       <tr><td>Vacuum my room (1x a week)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Vacuum living room and dining room (1x a week)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
       <tr><td>Make supper (2x a week)</td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="no">no</span></td><td><span class="no">no</span></td></tr>
-      <tr><td>Set the table</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
-      <tr><td>Walk my dog Lulu (after dinner)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
-      <tr><td>Wipe kitchen counters</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Set the table (when I cook)</td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="no">no</span></td><td><span class="no">no</span></td></tr>
+      <tr><td>Walk my dog Lulu (after dinner)</td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="no">no</span></td></tr>
+      <tr><td>Wipe kitchen counters (before bed)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
       <tr><td>Wash the dishes</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
-      <tr><td>Take out the trash</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
       <tr><td>Sweep the floor</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
       <tr><td>Load or unload the dishwasher</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
       <tr><td>Tidy the shoes by the door</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
@@ -59,6 +60,7 @@
       <tr><td>Water the plants</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
     </tbody>
   </table>
+  <p class="pill">Every morning: take my pill before 7:40.</p>
   <p class="reward">My reward this week: <span class="line"></span></p>
   <div class="mid">
     <div class="col">
