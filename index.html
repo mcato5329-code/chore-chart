@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Weekly Chore Chart</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 18px; background: #f4f4f4; color: #111; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.25; }
+  .sheet { width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.4in 0.45in; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
+  h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: .5px; }
+  .top { display: flex; gap: 24px; margin: 0 0 10px; font-size: 12px; }
+  .line { display: inline-block; border-bottom: 1px solid #111; width: 1.7in; height: 14px; vertical-align: bottom; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+  th, td { border: 1px solid #777; padding: 3px 4px; text-align: center; }
+  th { background: #eee; font-size: 11px; }
+  th:first-child, td:first-child { width: 2.35in; text-align: left; }
+  td { height: 22px; }
+  .box { display: inline-block; width: 11px; height: 11px; border: 1.2px solid #333; border-radius: 2px; vertical-align: middle; }
+  .no { color: #999; font-size: 10px; }
+  .mid { display: flex; gap: 14px; margin-top: 10px; }
+  .col { flex: 1; }
+  h2 { font-size: 13px; margin: 0 0 4px; border-bottom: 1px solid #111; padding-bottom: 2px; }
+  .ideas { columns: 2; column-gap: 12px; margin: 0; padding-left: 16px; font-size: 11px; }
+  .ideas li { margin-bottom: 2px; break-inside: avoid; }
+  .blank { border-bottom: 1px solid #555; height: 18px; }
+  .reward { margin: 8px 0 0; font-size: 12px; }
+  .reward .line { width: 2.6in; }
+  .note { margin: 8px 0 0; font-size: 10px; color: #444; }
+  .btn { display: block; margin: 12px auto 0; padding: 8px 18px; font-size: 14px; background: #111; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
+  @media print {
+    @page { size: letter portrait; margin: 0.35in; }
+    body { background: #fff; padding: 0; }
+    .sheet { width: auto; min-height: 0; margin: 0; padding: 0; box-shadow: none; }
+    .btn { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <h1>MY WEEKLY CHORE CHART</h1>
+  <div class="top"><div>Name: <span class="line"></span></div><div>Week of: <span class="line"></span></div></div>
+  <table>
+    <thead><tr><th>Chore</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th></tr></thead>
+    <tbody>
+      <tr><td>Vacuum my room (1x a week)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Make supper (2x a week)</td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="box"></span></td><td><span class="no">no</span></td><td><span class="no">no</span></td><td><span class="no">no</span></td></tr>
+      <tr><td>Set the table</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Walk my dog Lulu (after dinner)</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Wipe kitchen counters</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Wash the dishes</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Take out the trash</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Sweep the floor</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Load or unload the dishwasher</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Tidy the shoes by the door</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Refill Lulu's water bowl</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Clean the microwave</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Wash the windows with a cloth</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+      <tr><td>Water the plants</td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td><td><span class="box"></span></td></tr>
+    </tbody>
+  </table>
+  <p class="reward">My reward this week: <span class="line"></span></p>
+  <div class="mid">
+    <div class="col">
+      <h2>SUPPER IDEAS</h2>
+      <ul class="ideas">
+        <li>Spaghetti</li><li>Tacos</li><li>Quesadillas</li><li>Chicken and rice</li><li>Sausage and veggies</li><li>Grilled cheese and soup</li><li>Burgers</li><li>Chili</li><li>Breakfast for dinner</li><li>Tortilla pizza</li><li>Stir-fry noodles</li><li>Baked potatoes</li>
+      </ul>
+      <p class="note">Ask a grown-up for stove or oven help.</p>
+    </div>
+    <div class="col">
+      <h2>WHITEBOARD EXTRAS</h2>
+      <div class="blank"></div><div class="blank"></div><div class="blank"></div><div class="blank"></div>
+    </div>
+  </div>
+  <p class="note">Do one chore a day. Ask for help if a chore feels too big.</p>
+</div>
+<button class="btn" onclick="window.print()">Print this page</button>
+</body>
+</html>
