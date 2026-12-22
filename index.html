@@ -7,26 +7,31 @@
 <style>
   * { box-sizing: border-box; }
   body { margin: 0; padding: 18px; background: #f4f4f4; color: #111; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 1.25; }
-  .sheet { width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.4in 0.45in; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
+  .sheet { width: 8.5in; min-height: 11in; margin: 0 auto; padding: 0.38in 0.45in; background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.15); }
   h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: .5px; }
-  .top { display: flex; gap: 24px; margin: 0 0 10px; font-size: 12px; }
+  .top { display: flex; gap: 24px; margin: 0 0 9px; font-size: 12px; }
   .line { display: inline-block; border-bottom: 1px solid #111; width: 1.7in; height: 14px; vertical-align: bottom; }
   .name { font-weight: bold; }
   table { width: 100%; border-collapse: collapse; table-layout: fixed; }
   th, td { border: 1px solid #777; padding: 3px 4px; text-align: center; }
   th { background: #eee; font-size: 11px; }
   th:first-child, td:first-child { width: 2.45in; text-align: left; }
-  td { height: 22px; }
+  td { height: 21px; }
   .box { display: inline-block; width: 11px; height: 11px; border: 1.2px solid #333; border-radius: 2px; vertical-align: middle; }
   .no { color: #999; font-size: 10px; }
-  .mid { display: flex; gap: 14px; margin-top: 12px; }
-  .col { flex: 1; }
-  h2 { font-size: 13px; margin: 0 0 4px; border-bottom: 1px solid #111; padding-bottom: 2px; }
-  .ideas { columns: 2; column-gap: 12px; margin: 0; padding-left: 16px; font-size: 11px; }
-  .ideas li { margin-bottom: 2px; break-inside: avoid; }
-  .blank { border-bottom: 1px solid #555; height: 20px; }
-  .note { margin: 8px 0 0; font-size: 10px; color: #444; }
-  .pill { margin: 10px 0 0; font-size: 11px; font-weight: bold; }
+  .mid { display: flex; gap: 16px; margin-top: 10px; }
+  .col { flex: 1.1; }
+  .col.wide { flex: 1; }
+  h2 { font-size: 12px; margin: 0 0 4px; border-bottom: 1px solid #111; padding-bottom: 2px; letter-spacing: .3px; }
+  .ideas { margin: 0; padding-left: 15px; font-size: 10.5px; }
+  .ideas li { margin-bottom: 1px; }
+  .blank { border-bottom: 1px solid #555; height: 18px; }
+  .day { display: flex; align-items: flex-end; gap: 4px; height: 18px; font-size: 10.5px; }
+  .day span:first-child { width: 26px; }
+  .day span:last-child { flex: 1; border-bottom: 1px solid #555; height: 13px; }
+  .total { margin: 3px 0 0; font-size: 10.5px; font-weight: bold; }
+  .note { margin: 6px 0 0; font-size: 10px; color: #444; }
+  .pill { margin: 8px 0 0; font-size: 11px; font-weight: bold; }
   .btn { display: block; margin: 12px auto 0; padding: 8px 18px; font-size: 14px; background: #111; color: #fff; border: 0; border-radius: 6px; cursor: pointer; }
   @media print {
     @page { size: letter portrait; margin: 0.35in; }
@@ -61,7 +66,7 @@
   </table>
   <p class="pill">Every morning: take my pill before 7:40.</p>
   <div class="mid">
-    <div class="col">
+    <div class="col wide">
       <h2>SUPPER IDEAS</h2>
       <ul class="ideas">
         <li>Spaghetti</li><li>Tacos</li><li>Quesadillas</li><li>Chicken and rice</li><li>Sausage and veggies</li><li>Grilled cheese and soup</li><li>Burgers</li><li>Chili</li><li>Breakfast for dinner</li><li>Tortilla pizza</li><li>Stir-fry noodles</li><li>Baked potatoes</li>
@@ -70,7 +75,18 @@
     </div>
     <div class="col">
       <h2>WHITEBOARD EXTRAS</h2>
-      <div class="blank"></div><div class="blank"></div><div class="blank"></div><div class="blank"></div>
+      <div class="blank"></div><div class="blank"></div><div class="blank"></div><div class="blank"></div><div class="blank"></div>
+    </div>
+    <div class="col">
+      <h2>SCREEN TIME (2 HRS A WEEK)</h2>
+      <div class="day"><span>Mon</span><span></span></div>
+      <div class="day"><span>Tue</span><span></span></div>
+      <div class="day"><span>Wed</span><span></span></div>
+      <div class="day"><span>Thu</span><span></span></div>
+      <div class="day"><span>Fri</span><span></span></div>
+      <div class="day"><span>Sat</span><span></span></div>
+      <div class="day"><span>Sun</span><span></span></div>
+      <p class="total">Total: ______ / 2 hours</p>
     </div>
   </div>
   <p class="note">Do one chore a day. Ask for help if a chore feels too big.</p>
